@@ -350,7 +350,7 @@ export function Lanyard({ years }: { years: number }) {
                       <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-400 opacity-60 motion-reduce:hidden" />
                       <span className="relative size-1.5 rounded-full bg-emerald-400" />
                     </span>
-                    Available
+                    Active
                   </span>
                 </div>
 

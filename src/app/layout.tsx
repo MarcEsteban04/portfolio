@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     "web developer Philippines",
     "Next.js developer",
     "Flutter developer",
-    "freelance developer Bulacan",
+    "software developer Bulacan",
   ],
 };
 

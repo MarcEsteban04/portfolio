@@ -11,7 +11,7 @@ export const contentType = "image/png";
 export default async function Image() {
   const portrait = await publicImage("profile.webp", 400);
   return ogImage({
-    eyebrow: "Available for freelance work",
+    eyebrow: "Full-time at Acore Technology",
     title: profile.name,
     subtitle: "Full-stack developer in Bulacan, Philippines, building web apps, business systems, Flutter apps and AI features.",
     picture: (

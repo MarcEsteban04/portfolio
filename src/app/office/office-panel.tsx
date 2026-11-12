@@ -36,7 +36,7 @@ const bookCards = [
     action: "Open the project",
   })),
   { title: "Experience", body: "Where I've worked and what I shipped there.", meta: "Career", href: "/#experience", action: "See my experience" },
-  { title: "Get in touch", body: "Open for freelance projects and full-time roles.", meta: "Contact", href: "/#contact", action: "Contact me" },
+  { title: "Get in touch", body: "Questions about my work, or just want to say hello.", meta: "Contact", href: "/#contact", action: "Contact me" },
 ];
 
 const weatherKinds: WeatherKind[] = ["clear", "cloudy", "rain", "storm"];

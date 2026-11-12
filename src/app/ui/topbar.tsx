@@ -86,7 +86,7 @@ export function Topbar({ projects }: { projects: NavProject[] }) {
           className="hidden h-9 items-center gap-2 rounded-lg bg-white px-3.5 text-sm font-medium text-black transition-colors hover:bg-zinc-200 sm:inline-flex"
         >
           <Icon name="mail" />
-          Hire me
+          Contact
         </a>
 
         <CommandTrigger

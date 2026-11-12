@@ -12,7 +12,7 @@ const STORAGE_KEY = "ask-conversation";
 
 const suggestions = [
   "What does Marc build?",
-  "Is he available for freelance work?",
+  "Where does he work now?",
   "Tell me about Obsidian",
   "What's his tech stack?",
 ];

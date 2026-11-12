@@ -103,7 +103,7 @@ export default async function Home() {
           <div className="flex flex-col">
             <p className="inline-flex w-fit items-center gap-2.5 rounded-full border border-white/10 px-3 py-1 text-xs text-zinc-300">
               <StatusDot />
-              Available for freelance work
+              Full-time at Acore Technology
             </p>
             <h1
               id="overview-title"
@@ -123,7 +123,7 @@ export default async function Home() {
                 href={`mailto:${profile.email}`}
                 className="inline-flex h-11 items-center gap-2 rounded-xl bg-white px-5 text-sm font-medium text-black transition-[background-color,transform] hover:bg-zinc-200 active:scale-[0.98]"
               >
-                Start a project
+                Get in touch
                 <Icon name="arrowRight" />
               </a>
               <Link
@@ -175,11 +175,10 @@ export default async function Home() {
               id="work-title"
               className="text-[15px] font-medium tracking-tight text-zinc-100"
             >
-              Work with me
+              What I do
             </h2>
-            <span className="inline-flex items-center gap-2 text-xs text-zinc-400">
-              <StatusDot />
-              Taking projects
+            <span className="text-xs text-zinc-500">
+              Not taking projects
             </span>
           </div>
           <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-zinc-500">
@@ -218,7 +217,7 @@ export default async function Home() {
           <div className="my-6">
             <AskPrompt
               questions={[
-                "Are you available for a project?",
+                "Where do you work now?",
                 "What's your tech stack?",
                 "Show me your best project",
               ]}
