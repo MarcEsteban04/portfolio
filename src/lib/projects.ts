@@ -16,6 +16,8 @@ export type Project = {
   organization?: string;
   // What kind of project it is, for grouping my own projects in the sidebar.
   category?: "Mobile apps" | "AI tools";
+  // Kept here but left off the site for now.
+  hidden?: boolean;
   // Public repos link to GitHub; private ones are described in full on their page instead.
   repo: { visibility: "public"; url: string } | { visibility: "private" };
   icon: string;
@@ -30,7 +32,7 @@ export type Project = {
   details: { title: string; rows: { label: string; value: string }[] }[];
 };
 
-export const projects: Project[] = [
+export const allProjects: Project[] = [
   {
     slug: "obsidian",
     category: "Mobile apps",
@@ -307,6 +309,7 @@ export const projects: Project[] = [
   },
   {
     slug: "shipwright",
+    hidden: true,
     category: "AI tools",
     name: "Shipwright",
     tagline: "Agents ship. You merge.",
@@ -1035,6 +1038,9 @@ export const projects: Project[] = [
     ],
   },
 ];
+
+// The projects shown on the site.
+export const projects = allProjects.filter((project) => !project.hidden);
 
 export function getProject(slug: string) {
   return projects.find((project) => project.slug === slug);

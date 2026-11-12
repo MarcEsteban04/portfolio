@@ -51,7 +51,7 @@ export const profile = {
     "I'm a full-stack developer from Bocaue, Bulacan. I take software from a blank page to production: the database schema, the API, and the screens people actually use. Mostly web apps and business systems, and more and more mobile apps and AI features.",
     "By day I'm at Acore Technology, keeping client systems running: fixing bugs, building feature requests, connecting Shopify and Zoho CRM, and looking after the Vanderlyn ERP, where I lead the bigger pieces like vendor and customer onboarding. Before that I freelanced from 2023, built an inventory and point-of-sale system for M5B Hardware that cut manual entry errors by 40%, and did IT support for the Municipality of Sta. Maria.",
     "Outside work I'm always building something. This year that's been Flutter apps on Supabase (Velora, a money companion for everyday life in the Philippines; PayPaw, a bills tracker; What's Cooking, a recipe app), Acadify, an AI study companion that turns school materials into reviewers, flashcards and quizzes, and Nexus, an offline-first Windows app that brings money, receipts, passwords and games into one place, with AES-256 encryption and AI through OpenAI or Groq.",
-    "I plan before I build: most projects start with a written spec, a sprint-by-sprint roadmap and a design system, and they ship with tests. I work alongside AI tools every day, enough that I built Shipwright, a board that hands tasks to Claude Code agents and gets back pull requests I review and merge.",
+    "I plan before I build: most projects start with a written spec, a sprint-by-sprint roadmap and a design system, and they ship with tests. I work alongside AI tools every day.",
   ],
 };
 

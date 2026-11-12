@@ -2,15 +2,17 @@ import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
-import { getProject, projects } from "./projects.ts";
+import { allProjects, getProject, projects } from "./projects.ts";
 
 const publicDir = fileURLToPath(new URL("../../public", import.meta.url));
 
-test("shows Obsidian, Velora, Shipwright and the Vanderlyn ERP", () => {
+test("shows Obsidian, Velora and the Vanderlyn ERP, and keeps Shipwright hidden", () => {
   assert.deepEqual(
     projects.map((project) => project.slug),
-    ["obsidian", "velora", "shipwright", "prism", "careerly", "auralis", "vanderlyn"],
+    ["obsidian", "velora", "prism", "careerly", "auralis", "vanderlyn"],
   );
+  assert.ok(allProjects.some((project) => project.slug === "shipwright"));
+  assert.equal(getProject("shipwright"), undefined);
 });
 
 test("every icon and screenshot exists in public/", () => {
@@ -39,11 +41,6 @@ test("private repos have no public link and are described in full", () => {
   assert.equal(obsidian?.repo.visibility, "private");
   assert.ok(!("url" in obsidian.repo));
   assert.ok(obsidian.features.length > 0 && obsidian.details.length > 0);
-
-  const shipwright = getProject("shipwright");
-  assert.equal(shipwright?.repo.visibility, "private");
-  assert.ok(!("url" in shipwright.repo));
-  assert.ok(shipwright.features.length > 0 && shipwright.details.length > 0);
 
   const velora = getProject("velora");
   assert.deepEqual(velora?.repo, {
