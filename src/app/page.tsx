@@ -132,6 +132,13 @@ export default async function Home() {
               >
                 Browse projects
               </Link>
+              <a
+                href="/Marc_Esteban_Resume.pdf"
+                download
+                className="inline-flex h-11 items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-5 text-sm font-medium text-zinc-100 transition-colors hover:border-white/20 hover:bg-white/[0.07]"
+              >
+                Download resume
+              </a>
               <CommandTrigger className="hidden items-center gap-2 px-2 text-xs text-zinc-500 transition-colors hover:text-zinc-300 sm:inline-flex">
                 <ShortcutHint />
                 to explore
