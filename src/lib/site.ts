@@ -34,9 +34,10 @@ export function pageMetadata({
 }
 
 // Who the site is about, for search engines (schema.org JSON-LD): a Person,
-// with where he works and studied and what he knows, and the site itself.
+// with his professional background, education and skills, and the site itself.
 export function personJsonLd() {
   const person = `${siteUrl}/#person`;
+  const currentJob = experience.find((job) => job.period === "Present");
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -54,7 +55,7 @@ export function personJsonLd() {
           addressRegion: "Bulacan",
           addressCountry: "PH",
         },
-        worksFor: { "@type": "Organization", name: experience[0].company },
+        ...(currentJob ? { worksFor: { "@type": "Organization", name: currentJob.company } } : {}),
         alumniOf: { "@type": "CollegeOrUniversity", name: education.school },
         knowsAbout: skills.flatMap((group) => group.items),
         sameAs: [`https://github.com/${profile.github}`],

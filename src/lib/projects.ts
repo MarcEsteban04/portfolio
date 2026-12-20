@@ -899,7 +899,7 @@ export const allProjects: Project[] = [
     name: "Vanderlyn ERP",
     tagline: "ERP development and maintenance for a hotel supply business.",
     summary:
-      "My day-to-day work at Acore Technology: building and maintaining the ERP that runs a supplier of hotel products, from quotes and CRM to purchase orders, sales orders, inventory and accounting sync. I've shipped over 2,300 commits to it since December 2025, working in a shared codebase where every change goes through a pull request. The screens below are recreated with made-up data; no client information is shown.",
+      "My work at Acore Technology from December 2025 to December 2026 involved building and maintaining the ERP that runs a supplier of hotel products, from quotes and CRM to purchase orders, sales orders, inventory and accounting sync. I shipped over 2,300 commits to it during that time, working in a shared codebase where every change goes through a pull request. The screens below are recreated with made-up data; no client information is shown.",
     year: "2025–2026",
     platform: "Web · Next.js",
     organization: "Acore Technology",
@@ -1013,7 +1013,7 @@ export const allProjects: Project[] = [
         title: "My role",
         rows: [
           { label: "Position", value: "Full-Stack Developer at Acore Technology" },
-          { label: "Since", value: "December 2025, ongoing" },
+          { label: "Period", value: "Dec 2025 — Dec 2026" },
           { label: "Commits", value: "2,300+" },
           { label: "Workflow", value: "A shared codebase with a small team; every change goes through a pull request" },
         ],

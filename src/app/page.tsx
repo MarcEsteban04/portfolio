@@ -75,7 +75,7 @@ export default async function Home() {
   const stats = getStats(years);
   const calendar = await getContributions(profile.github);
   const summary = calendar && summarize(calendar);
-  const current = experience[0];
+  const mostRecent = experience[0];
   const gpa = parseGpa(education.detail);
   const skillCount = skills.reduce((sum, group) => sum + group.items.length, 0);
 
@@ -103,7 +103,7 @@ export default async function Home() {
           <div className="flex flex-col">
             <p className="inline-flex w-fit items-center gap-2.5 rounded-full border border-white/10 px-3 py-1 text-xs text-zinc-300">
               <StatusDot />
-              Full-time at Acore Technology
+              {profile.availability}
             </p>
             <h1
               id="overview-title"
@@ -185,7 +185,7 @@ export default async function Home() {
               What I do
             </h2>
             <span className="text-xs text-zinc-500">
-              Not taking projects
+              Open to work
             </span>
           </div>
           <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-zinc-500">
@@ -258,13 +258,13 @@ export default async function Home() {
             </Link>
             <div className="rounded-xl border border-white/[0.06] bg-black/20 p-3">
               <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
-                Currently
+                Most recent role
               </span>
               <span className="mt-2 block truncate text-sm text-zinc-100">
-                {current.company}
+                {mostRecent.company}
               </span>
               <span className="block truncate text-xs text-zinc-500">
-                {current.role}
+                {mostRecent.role}
               </span>
             </div>
           </div>

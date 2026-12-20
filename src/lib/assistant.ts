@@ -44,7 +44,7 @@ export function buildSystemPrompt(now: Date = new Date()) {
     ...profile.about.map((paragraph) => `- ${paragraph}`),
     ...aboutFacts.map((fact) => `- ${fact.label}: ${fact.value}`),
     ...setup.map((group) => `- Setup, ${group.group.toLowerCase()}: ${group.items.map((item) => `${item.name} (${item.detail})`).join(", ")}`),
-    `- Shipping for ${years}+ years (since 2021). Works full time at Acore Technology and isn't taking freelance or side projects right now.`,
+    `- Shipping for ${years}+ years (since 2021). ${profile.availability}.`,
     `- Email: ${profile.email}. WhatsApp: ${profile.whatsapp}. Microsoft Teams: ${profile.teams}. GitHub: https://github.com/${profile.github}.`,
     `- Languages: ${languages.join(", ")}.`,
     "",
