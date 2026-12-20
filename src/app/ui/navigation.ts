@@ -38,7 +38,7 @@ export const sections = [
     id: "experience",
     label: "Experience",
     icon: "briefcase",
-    tip: "Where I've worked, from my current role back to my first.",
+    tip: "Where I've worked, from my most recent role back to my first.",
   },
   {
     id: "education",

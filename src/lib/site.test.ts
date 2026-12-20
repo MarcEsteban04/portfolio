@@ -14,6 +14,7 @@ test("structured data describes Marc and the site", () => {
   const [person, website] = personJsonLd()["@graph"] as Record<string, unknown>[];
   assert.equal(person["@type"], "Person");
   assert.equal(person.name, "Marc Esteban");
+  assert.equal(person.worksFor, undefined);
   assert.equal(person.url, siteUrl);
   assert.deepEqual(person.sameAs, ["https://github.com/MarcEsteban04"]);
   assert.ok((person.knowsAbout as string[]).includes("Next.js"));

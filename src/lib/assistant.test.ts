@@ -14,6 +14,8 @@ test("the system prompt carries the portfolio's facts and its rules", () => {
     "Marc Esteban",
     "marcdelacruzesteban@gmail.com",
     "Acore Technology",
+    "Available and looking for work",
+    "Dec 2025 — Dec 2026",
     "Obsidian",
     "Velora",
     "/projects/velora",
