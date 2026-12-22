@@ -309,7 +309,6 @@ export const allProjects: Project[] = [
   },
   {
     slug: "shipwright",
-    hidden: true,
     category: "AI tools",
     name: "Shipwright",
     tagline: "Agents ship. You merge.",

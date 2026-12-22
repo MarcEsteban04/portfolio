@@ -6,13 +6,13 @@ import { allProjects, getProject, projects } from "./projects.ts";
 
 const publicDir = fileURLToPath(new URL("../../public", import.meta.url));
 
-test("shows Obsidian, Velora and the Vanderlyn ERP, and keeps Shipwright hidden", () => {
+test("shows all seven featured projects including Shipwright", () => {
   assert.deepEqual(
     projects.map((project) => project.slug),
-    ["obsidian", "velora", "prism", "careerly", "auralis", "vanderlyn"],
+    ["obsidian", "velora", "shipwright", "prism", "careerly", "auralis", "vanderlyn"],
   );
   assert.ok(allProjects.some((project) => project.slug === "shipwright"));
-  assert.equal(getProject("shipwright"), undefined);
+  assert.equal(getProject("shipwright"), allProjects.find((project) => project.slug === "shipwright"));
 });
 
 test("every icon and screenshot exists in public/", () => {
