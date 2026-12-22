@@ -313,17 +313,17 @@ export const allProjects: Project[] = [
     name: "Shipwright",
     tagline: "Agents ship. You merge.",
     summary:
-      "A task board for handing work to Claude Code agents across my repos. I write a task and pick a repo; a runner on my machine gives it a fresh git worktree and an agent works it through a pipeline of checks, from tiering and reproducing the problem to code review, tests and a live test with screenshots. Every task comes back as a pull request with the evidence for each stage, and a person always reviews and merges.",
+      "A local workspace for handing work to Claude Code or Codex agents across my repos. I write a task, pick a repo and choose an agent. A runner on my machine creates a fresh git worktree where the agent works through eight stages, from reproducing the problem to code review, tests and a live test with screenshots. The workspace tracks the queue, agent usage, pull requests and decisions that need me. A person reviews and merges each PR. The screens and walkthrough use sample data.",
     year: "2026",
     platform: "Web · Next.js",
     repo: { visibility: "private" },
-    icon: "/projects/shipwright/icon.webp",
+    icon: "/projects/shipwright/redesign/icon.webp",
     framed: false,
     video: {
-      src: "/projects/shipwright/ad.mp4",
-      poster: "/projects/shipwright/ad-poster.webp",
+      src: "/projects/shipwright/redesign/ad.mp4",
+      poster: "/projects/shipwright/redesign/ad-poster.webp",
       title: "See it in action",
-      description: "A 45-second showreel of the app, on demo data",
+      description: "A 38-second walkthrough of the redesigned workspace, with sample data",
     },
     screenshotSize: { width: 1280, height: 800 },
     stack: [
@@ -334,45 +334,74 @@ export const allProjects: Project[] = [
       "SQLite",
       "Node.js",
       "Claude Code",
+      "Codex",
       "GitHub CLI",
       "Playwright",
     ],
     screenshots: [
       {
-        src: "/projects/shipwright/board.webp",
-        alt: "Shipwright task board with Backlog, Queued, Agent working and Needs you columns",
-        caption: "The board: every task across every repo, with live agent progress",
+        src: "/projects/shipwright/redesign/board.webp",
+        alt: "Shipwright task board showing six status columns with Claude Code and Codex agents",
+        caption: "The board — manage the queue, monitor running agents and see what needs your attention",
       },
       {
-        src: "/projects/shipwright/task.webp",
-        alt: "A finished task page with its stage-by-stage ledger and pull request",
-        caption: "Each task keeps a ledger: evidence for every stage the agent ran",
+        src: "/projects/shipwright/redesign/home.webp",
+        alt: "Shipwright workspace overview with task status totals, attention items and repositories",
+        caption: "Workspace overview — status, repositories and recent tasks",
       },
       {
-        src: "/projects/shipwright/proof.webp",
-        alt: "Proof section of a task with four screenshots of the change working",
-        caption: "Screenshot proof that the change works, embedded in the PR",
+        src: "/projects/shipwright/redesign/tasks.webp",
+        alt: "Light-mode Shipwright task list with filters, agent names, priority and status",
+        caption: "Task list — filter across repositories, agents, priorities and statuses",
       },
       {
-        src: "/projects/shipwright/how-it-works.webp",
-        alt: "How it works page with the five steps and the rules that override everything",
-        caption: "How it works: five steps, and the rules agents can't break",
+        src: "/projects/shipwright/redesign/review.webp",
+        alt: "Task overview with a pull request, merge and rework actions, and its details",
+        caption: "Review a completed change, merge the PR or send it back for rework",
       },
       {
-        src: "/projects/shipwright/repos.webp",
-        alt: "Repos page with connected repositories, their queues and dev servers",
-        caption: "Repos: a queue, agent settings and a dev server for each",
+        src: "/projects/shipwright/redesign/task.webp",
+        alt: "Pipeline and proof tab with the eight stages of a completed task and their recorded evidence",
+        caption: "Pipeline ledger — evidence for all eight stages of an agent run",
       },
       {
-        src: "/projects/shipwright/activity.webp",
-        alt: "Activity feed listing recent tasks and their status across repos",
-        caption: "Activity across every repo at a glance",
+        src: "/projects/shipwright/redesign/proof.webp",
+        alt: "Proof section of a Shipwright task with three screenshots of the change working",
+        caption: "Screenshot proof from the live test, attached to the pull request",
+      },
+      {
+        src: "/projects/shipwright/redesign/repos.webp",
+        alt: "Repositories page with synchronization, task counts, dev servers and agent settings",
+        caption: "Repositories — manage checkouts, dev servers and per-repo agent settings",
+      },
+      {
+        src: "/projects/shipwright/redesign/activity.webp",
+        alt: "Shipwright activity feed listing recent tasks and status across repositories",
+        caption: "Activity across every repository at a glance",
+      },
+      {
+        src: "/projects/shipwright/redesign/how-it-works.webp",
+        alt: "How it works page showing the shared Claude Code and Codex workflow and safety rules",
+        caption: "How it works — the shared pipeline and the rules agents follow",
+      },
+      {
+        src: "/projects/shipwright/redesign/settings.webp",
+        alt: "Light-mode settings page with connected Claude Code and Codex, notifications and cost caps",
+        caption: "Settings — connect agents and manage notifications and spending preferences",
       },
     ],
     features: [
       {
         title: "Write a task, get a PR",
-        body: "Pick a repo and say what done looks like. The task is queued by priority, an agent claims it, and it comes back as a pull request ready to review.",
+        body: "Pick a repo, choose an agent and say what done looks like. The task is queued by priority and comes back as a pull request ready to review.",
+      },
+      {
+        title: "One workspace across repos",
+        body: "An overview surfaces decisions and recent tasks. Switch between a filterable task list and a Kanban board, jump to a repo, or use keyboard shortcuts to find work and create tasks.",
+      },
+      {
+        title: "Claude Code and Codex",
+        body: "Connect both local CLIs, choose an agent and model per repo or task, and watch their usage separately. Both work through the same pipeline.",
       },
       {
         title: "One worktree per task",
@@ -430,7 +459,7 @@ export const allProjects: Project[] = [
         rows: [
           {
             label: "App",
-            value: "Next.js and React with Tailwind CSS, bound to 127.0.0.1 so it only runs on my own machine",
+            value: "Next.js and React with Tailwind CSS, with a responsive workspace in light and dark mode, bound to 127.0.0.1",
           },
           {
             label: "Database",
@@ -438,11 +467,11 @@ export const allProjects: Project[] = [
           },
           {
             label: "Runner",
-            value: "A Node process that polls the queue, claims tasks per repo up to a parallel limit, makes worktrees and starts headless Claude Code",
+            value: "A Node process that polls the queue, claims tasks per repo up to a parallel limit, creates worktrees and starts Claude Code or Codex headlessly",
           },
           {
             label: "Agents",
-            value: "Claude Code skills: /shipwright runs the queue, /ship-pipeline works one task, /shipwright-retro fixes the skills",
+            value: "Claude Code and Codex CLI sessions use shared pipeline instructions. /shipwright-retro turns friction reports into improvements",
           },
           {
             label: "CLI",

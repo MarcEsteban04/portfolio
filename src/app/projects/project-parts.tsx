@@ -8,7 +8,7 @@ import type { Project, Screenshot } from "@/lib/projects";
 const accents: Record<string, string> = {
   obsidian: "139 92 246",
   velora: "249 115 22",
-  shipwright: "129 140 248",
+  shipwright: "167 139 250",
   prism: "240 128 106",
   careerly: "103 195 204",
   auralis: "88 112 246",

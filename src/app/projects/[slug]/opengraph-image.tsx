@@ -15,7 +15,7 @@ export function generateStaticParams() {
 const accents: Record<string, string> = {
   obsidian: "#8b5cf6",
   velora: "#f97316",
-  shipwright: "#818cf8",
+  shipwright: "#a78bfa",
   vanderlyn: "#c7a46b",
 };
 
