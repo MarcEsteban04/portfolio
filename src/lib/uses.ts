@@ -39,6 +39,7 @@ export const setup: { group: string; items: UseItem[] }[] = [
       { name: "Git & GitHub", detail: "Version control and code review", logo: "GitHub" },
       { name: "Vercel", detail: "Hosting and deploys", logo: "Vercel" },
       { name: "Supabase", detail: "Postgres, auth and storage", logo: "Supabase" },
+      { name: "Obsidian Vault", detail: "Knowledge base and project notes", logo: "Obsidian Vault" },
     ],
   },
 ];

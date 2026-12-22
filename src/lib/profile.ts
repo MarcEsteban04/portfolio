@@ -135,7 +135,7 @@ export const skills = [
   },
   {
     group: "Tools",
-    items: ["Claude Code", "Codex", "Cursor", "Gemini", "Vercel"],
+    items: ["Claude Code", "Codex", "Cursor", "Gemini", "Vercel", "Obsidian Vault"],
   },
   {
     group: "Practice",
